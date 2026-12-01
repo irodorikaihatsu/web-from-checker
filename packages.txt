@@ -1,0 +1,6 @@
+chromium
+chromium-sandbox
+fontconfig
+fonts-liberation
+fonts-noto-cjk
+fonts-noto-color-emoji
